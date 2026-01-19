@@ -1,0 +1,28 @@
+body {
+    background-color: black;
+}
+.block5 {
+margin-top: 30px;
+align-items: start;
+display: flex;
+flex-direction: column-reverse;
+    gap: 15px;
+}
+
+.style {
+    background-color: blueviolet;
+    width: 150px;
+    height: 150px;
+}
+
+span {
+    display: block;
+    color: aliceblue;
+}
+
+.get-btn {
+    margin-top: 15px;
+    color: rgb(0, 0, 0);
+    padding: 30px 50px;
+    background-color: chartreuse;
+}
